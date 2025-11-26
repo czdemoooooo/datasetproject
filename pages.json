@@ -14,6 +14,13 @@
 	"pages": [
 		// pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
 		{
+			"path": "pages/datasetpage/tasksquare/tasksquare",
+			"style": {
+				"navigationBarTitleText": "任务广场"
+			}
+		},
+		{
+			
 			"path": "pages/tabBar/component/component",
 			"style": {
 				"navigationBarTitleText": "内置组件",
@@ -198,24 +205,65 @@
 				"navigationBarTitleText": "textarea"
 			}
 		},
+		
+		
+		// myrouter
 		{
 			"path": "pages/datasetpage/myinfo/myinfo",
 			"style": {
-				"navigationBarTitleText": "textarea"
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/datasetpage/myinfo/money",
+			"style": {
+				"navigationBarTitleText": "我的钱包"
 			}
 		},
 		{
 			"path": "pages/datasetpage/tasklist/tasklist",
 			"style": {
-				"navigationBarTitleText": "textarea"
+				"navigationBarTitleText": "数据商城"
+			}
+		},
+		// {
+		// 	"path": "pages/datasetpage/tasksquare/tasksquare",
+		// 	"style": {
+		// 		"navigationBarTitleText": "任务广场"
+		// 	}
+		// },
+		{
+			"path": "pages/datasetpage/tasksquare/createtask",
+			"style": {
+				"navigationBarTitleText": "发布任务"
 			}
 		},
 		{
-			"path": "pages/datasetpage/tasksquare/tasksquare",
+			"path": "pages/datasetpage/tasksquare/text-task/text-task",
 			"style": {
-				"navigationBarTitleText": "textarea"
+				"navigationBarTitleText": "文字对话任务"
 			}
 		},
+		{
+			"path": "pages/datasetpage/tasksquare/audio-task/audio-task",
+			"style": {
+				"navigationBarTitleText": "音频录入任务"
+			}
+		},
+		{
+			"path": "pages/datasetpage/tasksquare/image-task/image-task",
+			"style": {
+				"navigationBarTitleText": "图片拍摄任务"
+			}
+		},
+		{
+			"path": "pages/datasetpage/tasksquare/video-task/video-task",
+			"style": {
+				"navigationBarTitleText": "视频拍摄任务"
+			}
+		},
+		
+		//myrouterend
 		// #ifdef APP-PLUS || MP-WEIXIN || H5 || MP-BAIDU
 		{
 			"path": "pages/component/editor/editor",
@@ -1427,34 +1475,35 @@
 				"pagePath": "pages/datasetpage/tasklist/tasklist",
 				"iconPath": "static/component.png",
 				"selectedIconPath": "static/componentHL.png",
-				"text": "任务列表"
+				"text": "数据商城"
 			},{
 				"pagePath": "pages/datasetpage/myinfo/myinfo",
 				"iconPath": "static/component.png",
 				"selectedIconPath": "static/componentHL.png",
 				"text": "我的"
-			},{
-				"pagePath": "pages/tabBar/component/component",
-				"iconPath": "static/component.png",
-				"selectedIconPath": "static/componentHL.png",
-				"text": "内置组件"
-			},
-			{
-				"pagePath": "pages/tabBar/API/API",
-				"iconPath": "static/api.png",
-				"selectedIconPath": "static/apiHL.png",
-				"text": "接口"
-			}, {
-				"pagePath": "pages/tabBar/extUI/extUI",
-				"iconPath": "static/extui.png",
-				"selectedIconPath": "static/extuiHL.png",
-				"text": "扩展组件"
-			}, {
-				"pagePath": "pages/tabBar/template/template",
-				"iconPath": "static/template.png",
-				"selectedIconPath": "static/templateHL.png",
-				"text": "模板"
 			}
+			// ,{
+			// 	"pagePath": "pages/tabBar/component/component",
+			// 	"iconPath": "static/component.png",
+			// 	"selectedIconPath": "static/componentHL.png",
+			// 	"text": "内置组件"
+			// },
+			// {
+			// 	"pagePath": "pages/tabBar/API/API",
+			// 	"iconPath": "static/api.png",
+			// 	"selectedIconPath": "static/apiHL.png",
+			// 	"text": "接口"
+			// }, {
+			// 	"pagePath": "pages/tabBar/extUI/extUI",
+			// 	"iconPath": "static/extui.png",
+			// 	"selectedIconPath": "static/extuiHL.png",
+			// 	"text": "扩展组件"
+			// }, {
+			// 	"pagePath": "pages/tabBar/template/template",
+			// 	"iconPath": "static/template.png",
+			// 	"selectedIconPath": "static/templateHL.png",
+			// 	"text": "模板"
+			// }
 		]
 	}
 }
